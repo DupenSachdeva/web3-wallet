@@ -1,7 +1,4 @@
 export { Home } from "./components/home"
-export { WalletLayout } from "./components/wallet-layout"
-export { WalletHeader } from "./components/wallet-header"
-export { WalletCard } from "./components/wallet-card"
+
 export { SeedDisplay } from "./components/seed-display"
-export { Card } from "./components/card"
 export {Dashboard} from "./components/dashboard"

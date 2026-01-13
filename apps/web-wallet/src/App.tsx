@@ -7,6 +7,7 @@ function App() {
     <Routes>
       <Route path='/' element={<Home />} />
       <Route path='/dashboard' element={<Dashboard></Dashboard>}/>
+      <Route path='/create/solana' element={  }></Route>
     </Routes>
   )
 }

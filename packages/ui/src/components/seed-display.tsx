@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { WalletLayout } from './wallet-layout'
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from './card'
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../../../../apps/web-wallet/src/components/ui/card'
 import { Button } from "../../../../apps/web-wallet/src/components/ui/button"
 import { Eye, EyeOff, Copy, Check } from 'lucide-react'
 

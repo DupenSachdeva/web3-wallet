@@ -7,7 +7,9 @@
     "build": "tsc"
   },
   "dependencies": {
+    "bip39": "^3.1.0",
     "clsx": "^2.1.1",
+    "ethers": "^6.16.0",
     "idb": "^8.0.3",
     "tailwind-merge": "^2.6.0"
   }
