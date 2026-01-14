@@ -16,6 +16,9 @@ export function deriveEthWallet(mnemonic:string,index:number){
     const path = `m/44'/60'/0'/0/${index}`
     const derivedChild = hd.derivePath(path);
 
+    console.log(derivedChild);
+    
+
 
     return {
         address: derivedChild.address,
